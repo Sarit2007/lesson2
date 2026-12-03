@@ -11,3 +11,9 @@ function greet(name, greeting = "שלום") {
 }
 console.log(greet("דנה"));
 console.log(greet("דנה", "בוקר טוב"));
+
+// א3
+const calculate = (a, b, operation) => operation(a, b);
+console.log(calculate(6, 3, (x, y) => x + y));
+console.log(calculate(6, 3, (x, y) => x - y));
+console.log(calculate(6, 3, (x, y) => x * y));
