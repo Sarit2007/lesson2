@@ -14,10 +14,10 @@ book.price = 55;
 // ב2
 function bookCard(b) {
   return `<div style="border:1px solid #ccc;padding:12px;border-radius:8px;width:200px;text-align:center">
-    <h3>📘 ${b.title}</h3>
+    <h3> ${b.title}</h3>
     <p>${b.author}</p>
     <p>${b.pages} עמודים</p>
-    <p>💰 ${b.price} ש"ח</p>
+    <p> ${b.price} ש"ח</p>
   </div>`;
 }
 
