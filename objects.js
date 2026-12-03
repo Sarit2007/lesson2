@@ -49,3 +49,25 @@ function renderBooks() {
 }
 
 renderBooks();
+
+// ב4
+function discount(b, percent) {
+  b.price = Math.round(b.price * (1 - percent / 100));
+}
+
+function giveDiscount() {
+  discount(book, 10);
+  renderBooks();
+}
+
+function addOne(n) {
+  return n + 1;
+}
+
+let x = 5;
+addOne(x);
+console.log("x אחרי addOne(x):", x);
+
+discount(book, 10);
+renderBooks();
+console.log("מחיר הספר הראשון אחרי discount:", book.price);
