@@ -22,3 +22,30 @@ function bookCard(b) {
 }
 
 document.body.innerHTML = bookCard(book);
+
+// ב3
+function createBook(title, author, pages, price = 50) {
+  return {
+    title,
+    author,
+    pages,
+    price,
+    inStock: true
+  };
+}
+
+const secondBook = createBook("הארי פוטר", "ג׳. ק. רולינג", 280);
+
+function renderBooks() {
+  document.body.innerHTML = `
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+      ${bookCard(book)}
+      ${bookCard(secondBook)}
+    </div>
+    <div style="text-align:center;margin-top:16px">
+      <button onclick="giveDiscount()">הנחה על הספר הראשון</button>
+    </div>
+  `;
+}
+
+renderBooks();
